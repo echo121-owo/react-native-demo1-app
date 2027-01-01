@@ -39,3 +39,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+# @generated expo skills start
+.agents/skills/expo-sqlite
+# @generated expo skills end
+
+# Local Android signing credentials
+.local-signing/

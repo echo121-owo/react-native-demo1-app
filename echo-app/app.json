@@ -7,7 +7,8 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.echo121owo.walk"
     },
     "android": {
       "adaptiveIcon": {
@@ -15,10 +16,26 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.echo121owo.walk"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "用于在地图显示你的位置并记录步行路线。",
+          "locationAlwaysAndWhenInUsePermission": "开启记录后，即使切到后台或锁屏也会继续记录步行路线。暂停后停止后台记录。",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ]
+    ],
+    "scheme": "echowalk"
   }
 }
